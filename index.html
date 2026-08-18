@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#146c43" />
+    <title>Kas Pemuda Desa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar-brand-row"><a class="brand" href="#dashboard"><span class="brand-mark">KP</span><span>Kas<span>Pemuda</span></span></a></div>
+        <p class="sidebar-label">MENU UTAMA</p>
+        <nav class="nav-links">
+          <a class="nav-link active" data-page="dashboard" href="#dashboard"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span> Dashboard</a>
+          <a class="nav-link" data-page="transactions" href="#transactions"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M7 3v18M17 3v18M4 7h16M4 17h16"/><path d="m10 10 2-2 2 2M14 14l-2 2-2-2"/></svg></span> Transaksi</a>
+          <a class="nav-link" data-page="reports" href="#reports"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5z"/><path d="M16 3v4h4M8 12h8M8 16h8"/></svg></span> Laporan</a>
+          <a class="nav-link" data-page="qr" href="#qr"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM19 14h2v7h-4v-2h2zM14 19h2v2h-2z"/></svg></span> Payment QR/QRIS</a>
+        </nav>
+        <div class="sidebar-footer" id="sidebarAuth"></div>
+      </aside>
+      <main>
+        <header class="topbar">
+          <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+          <div><p class="eyebrow" id="pageEyebrow">RINGKASAN KEUANGAN</p><h1 id="pageTitle">Dashboard</h1></div>
+          <div class="top-actions"><span class="today" id="today"></span><button class="icon-button" id="themeButton" aria-label="Ubah tema">◐</button></div>
+        </header>
+        <section id="app" class="content" aria-live="polite"></section>
+        <footer class="site-footer">
+          <strong class="footer-title">Contacts</strong>
+          <div class="footer-contact" aria-label="Media sosial"><a class="social-link wa" href="https://wa.me/6285715214327" aria-label="WhatsApp">◔</a><a class="social-link fb" href="#" aria-label="Facebook">f</a><a class="social-link ig" href="#" aria-label="Instagram">◎</a></div>
+        </footer>
+      </main>
+    </div>
+    <div id="modalRoot"></div><div id="toastRoot" class="toast-root"></div>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
